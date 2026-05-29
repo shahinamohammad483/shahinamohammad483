@@ -1,16 +1,15 @@
-## Hi there 👋
+## About Me
 
-<!--
-**shahinamohammad483/shahinamohammad483** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+👋 Hi, I'm Mohammad Shahina
 
-Here are some ideas to get you started:
+🎓 B.Tech Graduate
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📊 Aspiring Data Analyst passionate about turning data into insights
+
+🌱 Currently learning Excel, SQL, Power BI, and Python
+
+📈 Building projects to strengthen my data analytics skills
+
+🎯 Seeking entry-level Data Analyst and Business Analyst opportunities
+
+📫 Connect with me on LinkedIn: https://www.linkedin.com/in/shahina-mohammad-29a721251/
